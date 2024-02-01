@@ -1,1 +1,1 @@
-01.02.2024 no idea what todo, custom weather in console?
+01.02.2024 no idea what todo, activate weather in console?
